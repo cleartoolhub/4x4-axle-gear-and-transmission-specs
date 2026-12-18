@@ -1,0 +1,30 @@
+id,name,displacement_l,aspiration,fuel,peak_torque_lb_ft,peak_torque_rpm,sweet_min_rpm,sweet_max_rpm,redline_rpm
+jeep-36-pentastar-jl,3.6L Pentastar V6 (JL),3.6,NA,gas,260,4800,2050,2400,6400
+jeep-20t-hurricane,2.0L Turbo I4 (JL),2,turbo,gas,295,3000,1950,2300,5800
+jeep-30d-ecodiesel,3.0L EcoDiesel V6 (JL / JT),3,diesel_turbo,diesel,442,1400,1700,2050,4400
+jeep-64-hemi-392,6.4L Hemi V8 (Wrangler 392),6.4,NA,gas,470,4300,1700,2100,6000
+jeep-36-pentastar-jk,3.6L Pentastar V6 (2012-2018 JK),3.6,NA,gas,260,4800,2200,2650,6400
+jeep-38-v6-jk,3.8L OHV V6 (2007-2011 JK),3.8,NA,gas,237,4000,2300,2750,5600
+jeep-36-pentastar-jt,3.6L Pentastar V6 (Gladiator JT),3.6,NA,gas,260,4400,2100,2450,6400
+ford-27t-ecoboost,2.7L EcoBoost Twin-Turbo V6 (Bronco / Ranger),2.7,twin_turbo,gas,415,3250,1850,2250,6000
+ford-23t-ecoboost,2.3L EcoBoost Turbo I4 (Bronco / Ranger),2.3,turbo,gas,325,3400,1850,2250,6200
+ford-30t-raptor,3.0L EcoBoost Twin-Turbo V6 (Bronco / Ranger Raptor),3,twin_turbo,gas,440,2750,1800,2200,6250
+ford-35t-ecoboost,3.5L EcoBoost Twin-Turbo V6 (F-150),3.5,twin_turbo,gas,500,3100,1550,1900,6000
+ford-50-coyote,5.0L Ti-VCT Coyote V8 (F-150),5,NA,gas,410,4250,1800,2150,6500
+ford-30d-powerstroke-au,3.0L Lion V6 Turbo-Diesel (AU Ranger),3,diesel_turbo,diesel,443,1750,1550,1950,4400
+ford-20d-biturbo-au,2.0L Bi-Turbo EcoBlue Diesel I4 (AU Ranger),2,diesel_turbo,diesel,369,1750,1650,2050,4500
+toyota-35-2grfks,3.5L 2GR-FKS Atkinson-Cycle V6 (Tacoma 3G),3.5,NA,gas,265,4600,2250,2650,6200
+toyota-24t-t24afts,2.4L T24A-FTS i-FORCE Turbo I4 (Tacoma 4G / 4Runner 6G / LC250),2.4,turbo,gas,317,1700,1700,2150,6000
+toyota-40-1grfe,4.0L 1GR-FE V6 (4Runner 5G),4,NA,gas,278,4400,2300,2700,5600
+toyota-28d-1gdftv,2.8L 1GD-FTV Turbo-Diesel I4 (AU Prado 250 / Hilux N80),2.8,diesel_turbo,diesel,369,1600,1600,2000,4400
+toyota-57-3urfe,5.7L 3UR-FE i-FORCE V8 (Tundra 2G),5.7,NA,gas,401,3600,1850,2250,5800
+toyota-34tt-v35a,3.4L V35A-FTS Twin-Turbo V6 (Tundra 3G),3.4,twin_turbo,gas,479,2400,1650,2050,5800
+gm-27t-turbomax,2.7L L3B TurboMax I4 (Colorado / Canyon 2023+),2.7,turbo,gas,430,3000,1650,2100,5600
+gm-36-lgz,3.6L LGZ V6 (Colorado / Canyon 2017-2022),3.6,NA,gas,275,4000,2000,2400,6800
+gm-53-ecotec3,5.3L L84 EcoTec3 V8 (Silverado / Sierra 1500),5.3,NA,gas,383,4100,1700,2000,5800
+gm-62-ecotec3,6.2L L87 EcoTec3 V8 (Silverado / Sierra 1500),6.2,NA,gas,460,4100,1800,2100,6000
+gm-30d-duramax,3.0L LZ0 Duramax Turbo-Diesel I6 (Silverado / Sierra 1500),3,diesel_turbo,diesel,495,1500,1450,1750,4500
+ram-57-hemi,5.7L Hemi V8 (Ram 1500 DT),5.7,NA,gas,410,3950,1800,2150,5800
+ram-30-hurricane,3.0L Hurricane Twin-Turbo I6 (Ram 1500 DT),3,twin_turbo,gas,469,3500,1700,2050,6100
+ram-64-hemi-hd,6.4L Heavy-Duty Hemi V8 (Ram 2500 / Power Wagon),6.4,NA,gas,429,4000,1900,2300,5800
+ram-67-cummins,6.7L Cummins Turbo-Diesel I6 (Ram 2500 HD),6.7,diesel_turbo,diesel,850,1700,1500,1850,3200

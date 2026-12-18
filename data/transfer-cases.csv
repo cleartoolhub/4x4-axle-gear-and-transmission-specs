@@ -1,0 +1,10 @@
+id,name,code,manufacturer,high_ratio,low_ratio,shift_type
+nv241-command-trac,NV241 GII Command-Trac (2.72:1),NV241,Magna / New Venture,1,2.72,manual
+nv241or-rock-trac,NV241OR Rock-Trac (4.00:1),NV241OR,Magna / New Venture,1,4,manual
+ford-emtc-272,Ford Part-Time 2-Speed EMTC (2.72:1),EMTC 2.72,BorgWarner / Ford,1,2.72,electronic
+ford-adv4x4-306,Ford Advanced 4x4 Electromechanical (3.06:1),Adv 4x4 3.06,BorgWarner / Ford,1,3.06,full_time_auto
+bw-esof-264,BorgWarner 2-Speed ESOF / TOD (2.64:1),BW 2.64,BorgWarner,1,2.64,electronic
+toyota-vf2bm-2566,Toyota VF2BM / TNGA-F 2-Speed (2.566:1),VF2BM / 2.57,Toyota / Aisin,1,2.566,electronic
+toyota-tundra2g-2618,Toyota Tundra 2G BorgWarner 2-Speed (2.618:1),Tundra 2G 2.618,BorgWarner / Toyota,1,2.618,electronic
+toyota-tundra3g-264,Toyota Tundra 3G TNGA-F 2-Speed (2.64:1),Tundra 3G 2.64,BorgWarner / Toyota,1,2.64,electronic
+gm-autotrac-272,GM Autotrac 2-Speed Active (2.72:1),Autotrac 2.72,Magna / General Motors,1,2.72,full_time_auto

@@ -1,0 +1,18 @@
+id,make,model,name,years,regions,stock_ratio,stock_tire_in,recommended_tires_in
+jeep-wrangler-jl,Jeep,Wrangler JL,Jeep Wrangler JL,2018-2026,US|CA|AU,4.1,32.8,33|35|37|38
+jeep-wrangler-jk,Jeep,Wrangler JK,Jeep Wrangler JK,2007-2018,US|CA|AU,3.73,32.1,33|35|37|38
+jeep-gladiator-jt,Jeep,Gladiator JT,Jeep Gladiator JT,2020-2026,US|CA|AU,4.1,32.8,33|35|37|38
+ford-bronco-6g,Ford,Bronco 6G,Ford Bronco 6G,2021-2026,US|CA,4.46,32.8,33|35|37|38
+ford-f150-10r80,Ford,F-150 (10R80),Ford F-150 (10R80),2018-2026,US|CA,3.55,32.1,33|35|37
+ford-ranger-nextgen,Ford,Ranger Next-Gen (US/AU),Ford Ranger Next-Gen (US/AU),2022-2026,US|CA|AU,3.73,31.6,33|35|37
+toyota-tacoma-3g,Toyota,Tacoma 3G,Toyota Tacoma 3G,2016-2023,US|CA,3.909,30.6,33|35|37
+toyota-tacoma-4g,Toyota,Tacoma 4G,Toyota Tacoma 4G,2024-2026,US|CA,3.583,32.6,33|35|37
+toyota-4runner-5g,Toyota,4Runner 5G,Toyota 4Runner 5G,2010-2024,US|CA,3.727,31.6,33|34|35
+toyota-4runner-6g-lc250,Toyota,4Runner 6G & LC250 / Prado,Toyota 4Runner 6G & Land Cruiser 250 / Prado,2024-2026,US|CA|AU,3.583,32.6,33|35|37
+toyota-tundra-2g,Toyota,Tundra 2G,Toyota Tundra 2G,2007-2021,US|CA,4.3,32.1,33|35|37
+toyota-tundra-3g,Toyota,Tundra 3G,Toyota Tundra 3G,2022-2026,US|CA,3.307,32.6,33|35|37
+chevy-colorado-canyon,Chevrolet / GMC,Colorado / Canyon,Chevy Colorado / GMC Canyon,2015-2026,US|CA,3.42,32.8,33|35
+chevy-silverado-1500,Chevrolet / GMC,Silverado / Sierra 1500,Chevy Silverado / GMC Sierra 1500,2019-2026,US|CA,3.23,32.6,33|35|37
+ram-1500-dt,Ram,1500 DT,Ram 1500 DT,2019-2026,US|CA,3.55,32.6,33|35|37
+ram-2500-hd,Ram,2500 Power Wagon / HD,Ram 2500 Power Wagon / HD,2019-2026,US|CA,4.1,33.2,35|37|38
+toyota-hilux-n80,Toyota,Hilux N80 (AU),Toyota Hilux N80 (AU),2015-2026,AU,3.909,31.6,32|33|35

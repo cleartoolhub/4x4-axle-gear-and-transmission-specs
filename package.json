@@ -1,0 +1,12 @@
+{
+  "name": "@cleartoolhub/4x4-axle-gear-and-transmission-specs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OEM 4x4 drivetrain reference specs: 17 platforms, 23 gearboxes, 19 axles, 29 engines & 9 transfer cases (JSON + CSV).",
+  "homepage": "https://gear.cleartoolhub.com",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  }
+}

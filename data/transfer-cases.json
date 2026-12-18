@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://gear.cleartoolhub.com",
+  "recordCount": 9,
+  "records": [
+    {
+      "id": "nv241-command-trac",
+      "name": "NV241 GII Command-Trac (2.72:1)",
+      "code": "NV241",
+      "manufacturer": "Magna / New Venture",
+      "high_ratio": 1,
+      "low_ratio": 2.72,
+      "shift_type": "manual"
+    },
+    {
+      "id": "nv241or-rock-trac",
+      "name": "NV241OR Rock-Trac (4.00:1)",
+      "code": "NV241OR",
+      "manufacturer": "Magna / New Venture",
+      "high_ratio": 1,
+      "low_ratio": 4,
+      "shift_type": "manual"
+    },
+    {
+      "id": "ford-emtc-272",
+      "name": "Ford Part-Time 2-Speed EMTC (2.72:1)",
+      "code": "EMTC 2.72",
+      "manufacturer": "BorgWarner / Ford",
+      "high_ratio": 1,
+      "low_ratio": 2.72,
+      "shift_type": "electronic"
+    },
+    {
+      "id": "ford-adv4x4-306",
+      "name": "Ford Advanced 4x4 Electromechanical (3.06:1)",
+      "code": "Adv 4x4 3.06",
+      "manufacturer": "BorgWarner / Ford",
+      "high_ratio": 1,
+      "low_ratio": 3.06,
+      "shift_type": "full_time_auto"
+    },
+    {
+      "id": "bw-esof-264",
+      "name": "BorgWarner 2-Speed ESOF / TOD (2.64:1)",
+      "code": "BW 2.64",
+      "manufacturer": "BorgWarner",
+      "high_ratio": 1,
+      "low_ratio": 2.64,
+      "shift_type": "electronic"
+    },
+    {
+      "id": "toyota-vf2bm-2566",
+      "name": "Toyota VF2BM / TNGA-F 2-Speed (2.566:1)",
+      "code": "VF2BM / 2.57",
+      "manufacturer": "Toyota / Aisin",
+      "high_ratio": 1,
+      "low_ratio": 2.566,
+      "shift_type": "electronic"
+    },
+    {
+      "id": "toyota-tundra2g-2618",
+      "name": "Toyota Tundra 2G BorgWarner 2-Speed (2.618:1)",
+      "code": "Tundra 2G 2.618",
+      "manufacturer": "BorgWarner / Toyota",
+      "high_ratio": 1,
+      "low_ratio": 2.618,
+      "shift_type": "electronic"
+    },
+    {
+      "id": "toyota-tundra3g-264",
+      "name": "Toyota Tundra 3G TNGA-F 2-Speed (2.64:1)",
+      "code": "Tundra 3G 2.64",
+      "manufacturer": "BorgWarner / Toyota",
+      "high_ratio": 1,
+      "low_ratio": 2.64,
+      "shift_type": "electronic"
+    },
+    {
+      "id": "gm-autotrac-272",
+      "name": "GM Autotrac 2-Speed Active (2.72:1)",
+      "code": "Autotrac 2.72",
+      "manufacturer": "Magna / General Motors",
+      "high_ratio": 1,
+      "low_ratio": 2.72,
+      "shift_type": "full_time_auto"
+    }
+  ]
+}

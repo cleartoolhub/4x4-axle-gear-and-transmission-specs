@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://gear.cleartoolhub.com",
+  "recordCount": 19,
+  "records": [
+    {
+      "id": "jeep-jl-m210-m220",
+      "name": "Dana Advantek M210 Front / M220 Rear (Rubicon / Heavy Duty)",
+      "front_axle": "Dana M210 (JL Dana 44)",
+      "rear_axle": "Dana M220 (JL Dana 44)",
+      "stock_ratios": "3.45|3.73|4.1|4.56|4.88",
+      "aftermarket_ratios": "3.73|4.1|4.56|4.88|5.13|5.38",
+      "max_ratio_front": 5.38,
+      "carrier_break_note": "M210/M220 wide-track axles support 4.56 through 5.38. Non-Rubicon Sport/Sahara models equipped with front M186 (Dana 30) should not exceed 4.88 on 37-inch tires due to pinion tooth limits."
+    },
+    {
+      "id": "jeep-jl-m186-m200",
+      "name": "Dana Advantek M186 (Dana 30) Front / M200 or M220 Rear (Sport / Sahara)",
+      "front_axle": "Dana M186 (JL Dana 30)",
+      "rear_axle": "Dana M200 / M220",
+      "stock_ratios": "3.45|3.73",
+      "aftermarket_ratios": "3.73|4.1|4.56|4.88|5.13",
+      "max_ratio_front": 4.88,
+      "carrier_break_note": "M186 front Dana 30 pinion gear becomes critically small above 4.88. Stop at 4.88 or upgrade to an M210 (Dana 44) front assembly for 37-inch rock builds."
+    },
+    {
+      "id": "jeep-jk-d30-d44",
+      "name": "Jeep JK Dana 30 Front / Dana 44 Rear (or Rubicon Dual Dana 44)",
+      "front_axle": "Dana 30 Reverse / Dana 44 (Rubicon)",
+      "rear_axle": "Dana 44 (JK Non-Rubicon / Rubicon)",
+      "stock_ratios": "3.21|3.73|4.1",
+      "aftermarket_ratios": "3.73|4.1|4.56|4.88|5.13|5.38",
+      "max_ratio_front": 4.88,
+      "carrier_break_note": "JK Dana 30 carrier break sits at 3.73+ (3.21 stock requires new front carrier). Pinion gear on JK Dana 30 at 5.13 is thin and prone to shock-load shear; cap Dana 30 at 4.88 or swap to Dana 44 for 5.13/5.38."
+    },
+    {
+      "id": "jeep-jt-m210-m220",
+      "name": "Jeep Gladiator JT Heavy-Duty Dana M210 Front / M220 Rear",
+      "front_axle": "Dana M210 (JT Wide/Standard Dana 44)",
+      "rear_axle": "Dana M220 (JT Heavy-Duty Dana 44)",
+      "stock_ratios": "3.73|4.1",
+      "aftermarket_ratios": "3.73|4.1|4.56|4.88|5.13|5.38",
+      "max_ratio_front": 5.38,
+      "carrier_break_note": "All Gladiator JT trims use M210 front and M220 rear housings. Heavy towing chassis on 37-inch tires strongly favors 5.13 over 4.88 with mandatory Tazer JL / AEV ProCal 850RE shift calibration."
+    },
+    {
+      "id": "ford-bronco-m210-m220",
+      "name": "Ford Bronco 6G Dana M210 Front / M220 Rear (Sasquatch / Badlands)",
+      "front_axle": "Dana M210 IFS (Cast-Iron FDU)",
+      "rear_axle": "Dana M220 Solid Rear",
+      "stock_ratios": "4.46|4.7",
+      "aftermarket_ratios": "3.73|4.46|4.7|4.88|5.13|5.38",
+      "max_ratio_front": 5.38,
+      "carrier_break_note": "Sasquatch and Badlands M210 FDU accepts bolted ring gears up to 5.38 (Revolution Gear, Yukon, Ford Performance). Non-Sasquatch Bronco M190 open carriers use laser-welded ring gears and require an aftermarket carrier or M210 FDU swap."
+    },
+    {
+      "id": "ford-bronco-m190-m220",
+      "name": "Ford Bronco 6G Dana M190 Front (Welded Carrier) / M220 Rear (Non-Sasquatch)",
+      "front_axle": "Dana M190 IFS (Aluminum FDU, Laser-Welded Carrier)",
+      "rear_axle": "Dana M220 Solid Rear",
+      "stock_ratios": "3.73|4.27|4.46",
+      "aftermarket_ratios": "3.73|4.46|4.88|5.13",
+      "max_ratio_front": 5.13,
+      "carrier_break_note": "Factory Non-Sasquatch M190 open front differential has a laser-welded ring gear. Yukon supplies direct M190 aftermarket ring & pinion kits in 4.88 and 5.13 requiring a replacement M190 carrier or ARB locker; 4.46 or 4.70 gearing requires a complete OEM assembly or Ford Performance M210 FDU swap (Revolution Gear covers M210 only)."
+    },
+    {
+      "id": "ford-f150-88-975",
+      "name": "Ford 8.8 IFS Front / Super 8.8 or 9.75 Rear",
+      "front_axle": "Ford 8.8 Reverse Rotation IFS",
+      "rear_axle": "Ford Super 8.8 (12-Bolt) / Ford 9.75",
+      "stock_ratios": "3.31|3.55|3.73|4.1",
+      "aftermarket_ratios": "3.55|3.73|4.1|4.56|4.88",
+      "max_ratio_front": 4.88,
+      "carrier_break_note": "Confirm rear axle housing (Super 8.8 12-bolt vs 9.75 12-bolt) via door-jamb axle code before ordering master install kits."
+    },
+    {
+      "id": "ford-ranger-m210-m220",
+      "name": "Ford Ranger Next-Gen Dana M210 / M220 Derived Axles",
+      "front_axle": "Dana M210 Derived IFS",
+      "rear_axle": "Dana M220 Derived Solid Rear",
+      "stock_ratios": "3.73|4.27",
+      "aftermarket_ratios": "3.73|4.1|4.27|4.56|4.88",
+      "max_ratio_front": 4.88,
+      "carrier_break_note": "Verify US EcoBoost vs AU 3.0D V6 / Raptor front differential spline count and locker carrier compatibility before ordering 4.56 or 4.88 gear sets."
+    },
+    {
+      "id": "toyota-tacoma3g-80-875",
+      "name": "Toyota 8.0-inch Clamshell IFS / 8.0-inch (AT) or 8.75-inch (MT/OR) Rear",
+      "front_axle": "Toyota 8.0-inch Reverse Clamshell IFS",
+      "rear_axle": "Toyota 8.0-inch (SR5/Sport AT) / 8.75-inch (TRD OR/Pro/MT)",
+      "stock_ratios": "3.909|4.3",
+      "aftermarket_ratios": "3.91|4.3|4.56|4.88|5.29",
+      "max_ratio_front": 5.29,
+      "carrier_break_note": "TRD Off-Road, TRD Pro, and Manual trucks use the 8.75-inch rear with factory e-locker; SR5/Sport automatics use the 8.0-inch open rear. Always match rear ring gear diameter when ordering 4.88 or 5.29 kits."
+    },
+    {
+      "id": "toyota-tngaf-tacoma4g",
+      "name": "Toyota TNGA-F Front Clamshell / 8.2-inch or 9.5-inch Rear (Tacoma 4G)",
+      "front_axle": "Toyota TNGA-F IFS Differential",
+      "rear_axle": "Toyota TNGA-F Rear (Open / E-Locker)",
+      "stock_ratios": "3.583|4.3",
+      "aftermarket_ratios": "4.3|4.56|4.88|5.29",
+      "max_ratio_front": 5.29,
+      "carrier_break_note": "Confirm exact TNGA-F rear housing (standard open vs TRD Off-Road / Pro / Trailhunter e-locker carrier) before ordering ratios steeper than 4.88."
+    },
+    {
+      "id": "toyota-4runner5g-80-82",
+      "name": "Toyota 8.0-inch Clamshell IFS / 8.2-inch Rear (4Runner 5G)",
+      "front_axle": "Toyota 8.0-inch Reverse Clamshell IFS",
+      "rear_axle": "Toyota 8.2-inch Solid Rear",
+      "stock_ratios": "3.727",
+      "aftermarket_ratios": "3.73|4.1|4.56|4.88",
+      "max_ratio_front": 4.88,
+      "carrier_break_note": "5.29 is deliberately excluded from the 5G 4Runner whitelist due to 8.0-inch front pinion tooth strength limits under heavy overland weight; 4.56 (33s) and 4.88 (35s) are the proven limit."
+    },
+    {
+      "id": "toyota-tngaf-lc250",
+      "name": "Toyota TNGA-F Differentials (4Runner 6G / Land Cruiser 250 / Prado)",
+      "front_axle": "Toyota TNGA-F IFS Differential",
+      "rear_axle": "Toyota TNGA-F Rear (Open / E-Locker)",
+      "stock_ratios": "3.583|3.727|4.1",
+      "aftermarket_ratios": "4.1|4.3|4.56|4.88",
+      "max_ratio_front": 4.88,
+      "carrier_break_note": "US 2.4T Hybrid models ship with 3.583 stock axles; AU 2.8D Prado models ship with 3.727-4.10 depending on grade. Verify rear e-locker vs open carrier prior to install."
+    },
+    {
+      "id": "toyota-tundra2g-90-105",
+      "name": "Toyota 9.0-inch Reverse IFS / 10.5-inch Rear (Tundra 2G)",
+      "front_axle": "Toyota 9.0-inch Reverse Rotation IFS",
+      "rear_axle": "Toyota 10.5-inch Heavy-Duty Rear",
+      "stock_ratios": "3.909|4.1|4.3",
+      "aftermarket_ratios": "4.1|4.3|4.88|5.29",
+      "max_ratio_front": 5.29,
+      "carrier_break_note": "Massive 10.5-inch rear ring gear handles 5.29 ratios easily under heavy 37-inch towing loads."
+    },
+    {
+      "id": "toyota-tundra3g-90-105",
+      "name": "Toyota TNGA-F 9.0-inch Reverse IFS / 10.5-inch Rear (Tundra 3G)",
+      "front_axle": "Toyota 9.0-inch Reverse IFS",
+      "rear_axle": "Toyota 10.5-inch Solid Rear",
+      "stock_ratios": "3.307",
+      "aftermarket_ratios": "4.1|4.88|5.29",
+      "max_ratio_front": 5.29,
+      "carrier_break_note": "Factory 3.307 ratio combined with 0.613 10th gear yields an ultra-tall 2.03 final drive. Re-gearing to 4.88 or 5.29 restores towing launch and lowers transmission oil temps on 35s-37s."
+    },
+    {
+      "id": "gm-colorado-m190-m220",
+      "name": "Dana M190 Front / M220 Rear (Colorado / Canyon 2023+ ZR2 / Trail Boss)",
+      "front_axle": "Dana M190 IFS (2023+ ZR2/TB) / GM 7.6",
+      "rear_axle": "Dana M220 / GM 8.6 Rear",
+      "stock_ratios": "3.42",
+      "aftermarket_ratios": "3.42|3.73|4.1|4.56",
+      "max_ratio_front": 4.56,
+      "carrier_break_note": "Dana Spicer and Yukon supply 4.10 and 4.56 ratios for 2023+ ZR2/Trail Boss M190/M220 drivetrains stepping to 35-inch tires."
+    },
+    {
+      "id": "gm-silverado-825-95",
+      "name": "GM 8.25-inch IFS Front / 9.5-inch (12-Bolt) or 8.6-inch Rear",
+      "front_axle": "GM 8.25-inch IFS",
+      "rear_axle": "GM 9.5-inch 12-Bolt / GM 8.6-inch Rear",
+      "stock_ratios": "3.23|3.42|3.73",
+      "aftermarket_ratios": "3.42|3.73|4.1|4.56|4.88",
+      "max_ratio_front": 4.88,
+      "carrier_break_note": "Verify 9.5-inch (Max Trailering / 6.2L / ZR2) vs 8.6-inch rear differential via GM RPO code before ordering ring and pinion kits."
+    },
+    {
+      "id": "ram-1500-zf215-925",
+      "name": "ZF 215mm IFS Front (Welded Carrier) / Chrysler 9.25 Rear",
+      "front_axle": "ZF 215mm Aluminum IFS (Welded Ring Gear)",
+      "rear_axle": "Chrysler 9.25 ZF Solid Rear",
+      "stock_ratios": "3.21|3.55|3.92",
+      "aftermarket_ratios": "3.55|3.92|4.11|4.56",
+      "max_ratio_front": 4.56,
+      "carrier_break_note": "Ram 1500 DT ZF 215mm front carrier features a factory welded ring gear. Re-gearing past 3.92 requires a Yukon carrier replacement kit (YG C215R + aftermarket front carrier)."
+    },
+    {
+      "id": "ram-2500-aam925-115",
+      "name": "AAM 9.25-inch Front / AAM 11.5-inch Rear (Ram 2500 HD / Power Wagon)",
+      "front_axle": "AAM 9.25-inch Solid Front",
+      "rear_axle": "AAM 11.5-inch Heavy-Duty Rear",
+      "stock_ratios": "3.73|4.1",
+      "aftermarket_ratios": "3.73|4.1|4.56|4.88|5.13",
+      "max_ratio_front": 5.13,
+      "carrier_break_note": "Power Wagon ships stock with 4.10 and factory front/rear e-lockers. Verify AAM 9.25 smart-bar and factory locker carrier break compatibility when ordering 4.88 or 5.13 gears for 37-inch+ tires."
+    },
+    {
+      "id": "toyota-hilux-n80-80-82",
+      "name": "Toyota 8.0-inch Clamshell IFS / 8.2-inch Rear (Hilux N80 AU)",
+      "front_axle": "Toyota 8.0-inch Reverse Clamshell IFS",
+      "rear_axle": "Toyota 8.2-inch Solid Rear (Open / E-Locker)",
+      "stock_ratios": "3.909|4.1",
+      "aftermarket_ratios": "3.91|4.1|4.3|4.56|4.88",
+      "max_ratio_front": 4.88,
+      "carrier_break_note": "Australian Hilux N80 2.8L 1GD turbo-diesel automatic models typically carry 3.909 or 4.10 stock gears; 4.30 suits mild 32-33 inch builds, 4.56 restores 110 km/h lockup on armored 33s, and 4.88 suits 35-inch builds."
+    }
+  ]
+}

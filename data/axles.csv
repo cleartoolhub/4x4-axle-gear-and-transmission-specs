@@ -1,0 +1,20 @@
+id,name,front_axle,rear_axle,stock_ratios,aftermarket_ratios,max_ratio_front
+jeep-jl-m210-m220,Dana Advantek M210 Front / M220 Rear (Rubicon / Heavy Duty),Dana M210 (JL Dana 44),Dana M220 (JL Dana 44),3.45|3.73|4.1|4.56|4.88,3.73|4.1|4.56|4.88|5.13|5.38,5.38
+jeep-jl-m186-m200,Dana Advantek M186 (Dana 30) Front / M200 or M220 Rear (Sport / Sahara),Dana M186 (JL Dana 30),Dana M200 / M220,3.45|3.73,3.73|4.1|4.56|4.88|5.13,4.88
+jeep-jk-d30-d44,Jeep JK Dana 30 Front / Dana 44 Rear (or Rubicon Dual Dana 44),Dana 30 Reverse / Dana 44 (Rubicon),Dana 44 (JK Non-Rubicon / Rubicon),3.21|3.73|4.1,3.73|4.1|4.56|4.88|5.13|5.38,4.88
+jeep-jt-m210-m220,Jeep Gladiator JT Heavy-Duty Dana M210 Front / M220 Rear,Dana M210 (JT Wide/Standard Dana 44),Dana M220 (JT Heavy-Duty Dana 44),3.73|4.1,3.73|4.1|4.56|4.88|5.13|5.38,5.38
+ford-bronco-m210-m220,Ford Bronco 6G Dana M210 Front / M220 Rear (Sasquatch / Badlands),Dana M210 IFS (Cast-Iron FDU),Dana M220 Solid Rear,4.46|4.7,3.73|4.46|4.7|4.88|5.13|5.38,5.38
+ford-bronco-m190-m220,Ford Bronco 6G Dana M190 Front (Welded Carrier) / M220 Rear (Non-Sasquatch),"Dana M190 IFS (Aluminum FDU, Laser-Welded Carrier)",Dana M220 Solid Rear,3.73|4.27|4.46,3.73|4.46|4.88|5.13,5.13
+ford-f150-88-975,Ford 8.8 IFS Front / Super 8.8 or 9.75 Rear,Ford 8.8 Reverse Rotation IFS,Ford Super 8.8 (12-Bolt) / Ford 9.75,3.31|3.55|3.73|4.1,3.55|3.73|4.1|4.56|4.88,4.88
+ford-ranger-m210-m220,Ford Ranger Next-Gen Dana M210 / M220 Derived Axles,Dana M210 Derived IFS,Dana M220 Derived Solid Rear,3.73|4.27,3.73|4.1|4.27|4.56|4.88,4.88
+toyota-tacoma3g-80-875,Toyota 8.0-inch Clamshell IFS / 8.0-inch (AT) or 8.75-inch (MT/OR) Rear,Toyota 8.0-inch Reverse Clamshell IFS,Toyota 8.0-inch (SR5/Sport AT) / 8.75-inch (TRD OR/Pro/MT),3.909|4.3,3.91|4.3|4.56|4.88|5.29,5.29
+toyota-tngaf-tacoma4g,Toyota TNGA-F Front Clamshell / 8.2-inch or 9.5-inch Rear (Tacoma 4G),Toyota TNGA-F IFS Differential,Toyota TNGA-F Rear (Open / E-Locker),3.583|4.3,4.3|4.56|4.88|5.29,5.29
+toyota-4runner5g-80-82,Toyota 8.0-inch Clamshell IFS / 8.2-inch Rear (4Runner 5G),Toyota 8.0-inch Reverse Clamshell IFS,Toyota 8.2-inch Solid Rear,3.727,3.73|4.1|4.56|4.88,4.88
+toyota-tngaf-lc250,Toyota TNGA-F Differentials (4Runner 6G / Land Cruiser 250 / Prado),Toyota TNGA-F IFS Differential,Toyota TNGA-F Rear (Open / E-Locker),3.583|3.727|4.1,4.1|4.3|4.56|4.88,4.88
+toyota-tundra2g-90-105,Toyota 9.0-inch Reverse IFS / 10.5-inch Rear (Tundra 2G),Toyota 9.0-inch Reverse Rotation IFS,Toyota 10.5-inch Heavy-Duty Rear,3.909|4.1|4.3,4.1|4.3|4.88|5.29,5.29
+toyota-tundra3g-90-105,Toyota TNGA-F 9.0-inch Reverse IFS / 10.5-inch Rear (Tundra 3G),Toyota 9.0-inch Reverse IFS,Toyota 10.5-inch Solid Rear,3.307,4.1|4.88|5.29,5.29
+gm-colorado-m190-m220,Dana M190 Front / M220 Rear (Colorado / Canyon 2023+ ZR2 / Trail Boss),Dana M190 IFS (2023+ ZR2/TB) / GM 7.6,Dana M220 / GM 8.6 Rear,3.42,3.42|3.73|4.1|4.56,4.56
+gm-silverado-825-95,GM 8.25-inch IFS Front / 9.5-inch (12-Bolt) or 8.6-inch Rear,GM 8.25-inch IFS,GM 9.5-inch 12-Bolt / GM 8.6-inch Rear,3.23|3.42|3.73,3.42|3.73|4.1|4.56|4.88,4.88
+ram-1500-zf215-925,ZF 215mm IFS Front (Welded Carrier) / Chrysler 9.25 Rear,ZF 215mm Aluminum IFS (Welded Ring Gear),Chrysler 9.25 ZF Solid Rear,3.21|3.55|3.92,3.55|3.92|4.11|4.56,4.56
+ram-2500-aam925-115,AAM 9.25-inch Front / AAM 11.5-inch Rear (Ram 2500 HD / Power Wagon),AAM 9.25-inch Solid Front,AAM 11.5-inch Heavy-Duty Rear,3.73|4.1,3.73|4.1|4.56|4.88|5.13,5.13
+toyota-hilux-n80-80-82,Toyota 8.0-inch Clamshell IFS / 8.2-inch Rear (Hilux N80 AU),Toyota 8.0-inch Reverse Clamshell IFS,Toyota 8.2-inch Solid Rear (Open / E-Locker),3.909|4.1,3.91|4.1|4.3|4.56|4.88,4.88
