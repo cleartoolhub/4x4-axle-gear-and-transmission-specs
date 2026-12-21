@@ -1,0 +1,40 @@
+{
+  "title": "4x4 Drivetrain, Axle Gear Ratios & OEM Transmission Specifications",
+  "upload_type": "dataset",
+  "description": "OEM 4x4 drivetrain reference specs: 17 platforms, 23 gearboxes, 19 axles, 29 engines & 9 transfer cases (JSON + CSV).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "4x4",
+    "offroad",
+    "gear-ratios",
+    "automotive",
+    "open-data",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://gear.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}
